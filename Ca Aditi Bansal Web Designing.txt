@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Smartwatch X100 Launch</title>
+</head>
+<body>
+    <!--Header Section-->
+    <h1>
+        Welcome to the Launch of Smartwatch X100
+    </h1>
+    <hr>
+    <!-- Product Description Section-->
+     <h2>
+        Revolutionary Smartwatch
+     </h2>
+    <p> 
+        The <b> Smartwatch X100</b> is the future of wearable technology. It helps you to stay <i> connected</i>, <u> active</u>, and <del>$399</del> <b>$299</b> only!
+
+    </p>
+    <br>
+    <!-- Product Image-->
+     <img src="Smartwatch X100.webp" alt="Smartwatch X100" width="300" height="300">
+     <!-- Feautures Section-->
+      <h2>
+        Top Features
+      </h2>
+      <u1 type="square">
+        <li> Heart-rate Monitoring</li>
+        <li> Magnetic Charger</li>
+        <li> User Manual</li>
+      </u1>
+    </o1>
+    
+    <!-- Comparision Table-->
+     <h2> Model Comparision</h2>
+     <table border="1">
+        <tr>
+            <th> Model</th>
+            <th> Battery Life</th>
+            <th> Price</th>
+        </tr>
+        <tr> 
+            <td> Smartwatch X100</td>
+            <td> 24 Hours</td>
+            <td> $299</td>
+        </tr>
+        <tr>
+            <td> SmartX Pro+</td>
+            <td> 36 Hours</td>
+            <td> $349</td>
+        </tr>
+        <tr>
+            <td> SmartX Ultra</td>
+            <td> 48 Hours</td>
+            <td> $399</td>
+        </tr>
+     </table>
+     <br>
+     <!-- External Link Section-->
+      <p>
+        Learn more about the latest smartwatches on
+        <a href="https://www.techradar.com" target="_blank"> TechRadar</a>
+      </p>
+
+    
+</body>
+</html>
